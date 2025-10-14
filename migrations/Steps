@@ -1,0 +1,35 @@
+# Steps to Set Up the Database
+
+## Using MySQL Command Line
+
+1. Open MySQL command line or MySQL Workbench
+
+2. Run the schema file:
+```bash
+mysql -u root -p < migrations/scheme.sql
+```
+
+## Or execute the SQL manually:
+
+1. Connect to MySQL:
+```bash
+mysql -u root -p
+```
+
+2. Copy and paste the contents of `scheme.sql`
+
+## Verify the setup:
+
+```sql
+USE nestjs_auth_db;
+SHOW TABLES;
+SELECT * FROM users;
+```
+
+## Default Sample Users
+
+All sample users have the password: `password123`
+
+- Username: `admin`, Email: `admin@example.com`
+- Username: `john_doe`, Email: `john@example.com`
+- Username: `jane_smith`, Email: `jane@example.com`
